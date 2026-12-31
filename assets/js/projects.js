@@ -40,6 +40,26 @@ window.PROJECTS = [
     demoLabel: { pt: "Ver o painel", en: "See the dashboard" },
   },
   {
+    id: "smart-stock",
+    featured: true,
+    title: "Smart Stock",
+    image: "assets/img/smart-stock.png",
+    imagePosition: "top",
+    summary: {
+      pt: "Gestão de estoque full stack com reposição inteligente: previsão de demanda, ponto de pedido e pedidos de compra gerados por fornecedor.",
+      en: "Full-stack inventory management with smart replenishment: demand forecasting, reorder points and purchase orders grouped by supplier.",
+    },
+    highlights: [
+      { pt: "Saldo derivado do livro de movimentos, custo médio e bloqueio de estoque negativo com lock no PostgreSQL (teste com 8 requisições simultâneas)", en: "Balances derived from a movement ledger, average costing and PostgreSQL row locks against negative stock (tested with 8 concurrent requests)" },
+      { pt: "Previsão escolhida por backtest de 5 modelos: WAPE de 18,1% contra 21,4% do baseline ingênuo", en: "Forecast picked by backtesting 5 models: 18.1% WAPE vs 21.4% for the naive baseline" },
+      { pt: "74 testes (backend em SQLite e PostgreSQL, front-end com Vitest), Docker e CI com deploy", en: "74 tests (backend on SQLite and PostgreSQL, frontend with Vitest), Docker and CI with deploy" },
+    ],
+    stack: ["React", "TypeScript", "FastAPI", "PostgreSQL", "SQLAlchemy", "Vite"],
+    repo: "https://github.com/FelipeBarboza1990/smart-stock",
+    demo: "https://felipebarboza1990.github.io/smart-stock/",
+    demoNote: { pt: "usuário operador ou admin, senha demo1234", en: "user operador or admin, password demo1234" },
+  },
+  {
     id: "neurothay",
     featured: true,
     title: "NeuroThay",
