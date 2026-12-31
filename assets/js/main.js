@@ -25,7 +25,7 @@
     "stack.title": "Tools",
     "stack.note": "Self-assessed level: Python and Pandas intermediate; SQL and Power BI growing. The other tools appear in the projects above, with public code.",
     "about.title": "Background",
-    "about.p1": "Before tech, I spent over 10 years in operations control for construction and production. Since 2020 I have run TS3 Smart, my own communication-server hosting business.",
+    "about.p1": "Before tech, I worked in operations control for construction and production from 2011 to 2017, as a timekeeper and weighing clerk. Since 2020 I have run TS3 Smart, my own communication-server hosting business.",
     "about.p2": "That shapes how I work: I start from the business problem (who uses it, what they decide and how to measure success) and only then pick the technology. In 2026 I completed my degree in Systems Analysis and Development and have been building complete systems and analyses, published with tests and documentation.",
     "contact.title": "Let's talk",
     "contact.p": "Open to junior Python Developer, Software Developer, API Developer, Systems Analyst, Data Analyst and BI Analyst roles.",
